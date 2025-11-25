@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Good Job</title>
+  <title>Esay Job</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link href="https://cdn.jsdelivr.net/npm/tailwindcss@latest/dist/tailwind.min.css" rel="stylesheet">
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
@@ -46,7 +46,7 @@
   <div id="loadingOverlay" class="fixed inset-0 bg-black flex items-center justify-center z-50">
     <div class="text-center">
       <div class="loader mx-auto mb-4"></div>
-      <h1 class="text-2xl font-bold animate-pulse bg-gradient-to-r from-yellow-400 via-green-300 to-yellow-400 bg-clip-text text-transparent" style="font-family: 'Audiowide', cursive;">Good Job</h1>
+      <h1 class="text-2xl font-bold animate-pulse bg-gradient-to-r from-yellow-400 via-green-300 to-yellow-400 bg-clip-text text-transparent" style="font-family: 'Audiowide', cursive;">Esay Job</h1>
       <p class="text-gray-400 text-xs">Loading...</p>
     </div>
   </div>
@@ -55,9 +55,9 @@
   <header class="bg-black w-full max-w-md shadow-md py-2 px-3 mb-2 mx-auto border-b border-gray-600 flex items-center justify-between">
     <div class="flex items-center gap-2">
       <div class="bg-yellow-600 bg-opacity-50 border border-yellow-500 text-yellow-300 w-9 h-9 flex items-center justify-center font-bold rounded-full" style="font-family: 'Audiowide', cursive;">
-        GJ
+        EJ
       </div>
-      <h2 class="text-xl font-bold text-center bg-gradient-to-r from-yellow-400 via-green-300 to-yellow-400 bg-clip-text text-transparent" style="font-family: 'Audiowide', cursive;">Good Job</h2>
+      <h2 class="text-xl font-bold text-center bg-gradient-to-r from-yellow-400 via-green-300 to-yellow-400 bg-clip-text text-transparent" style="font-family: 'Audiowide', cursive;">Esay Job</h2>
     </div>
     <div class="flex items-center gap-6 text-2xl text-gray-100">
       <i class="fa-solid fa-headset font-bold text-1xl"></i>
@@ -127,8 +127,9 @@
     </div>
   </div>
 
+  
    <!-- Main Content -->
-  <main class="px-3 space-y-10">
+  <main class="px-3 space-y-5">
     <!-- MAIN BALANCE SECTION-->
     <div class="bg-black rounded-md p-4 flex items-center justify-between border border-gray-700 glow-yellow">
       <div class="text-white">
@@ -136,7 +137,7 @@
         <p id="mainBalance" class="text-xl text-yellow-400 font-bold mt-1 flex items-center">
           <i class="fa-solid fa-bangladeshi-taka-sign mr-1"></i>0.00
         </p>
-        <p class="mt-2 text-xs">Pro Earning
+        <p class="mt-2 text-xs hidden">Pro Earning
           <span id="totalproEarnings" class="text-yellow-400">
             <i class="fa-solid fa-bangladeshi-taka-sign mr-1"></i>0.00
           </span>
@@ -149,6 +150,53 @@
       </a>
     </div>
     </div>
+
+    <!-- Banner Carousel -->
+  <div class="w-full mx-auto overflow-hidden mb-4">
+    <div id="carousel" class="whitespace-nowrap transition-transform duration-700 ease-in-out flex">
+      <!-- Slide 1 -->
+      <div class="min-w-full px-4">
+        <div class="bg-gradient-to-r from-yellow-500 via-yellow-400 to-yellow-300 p-4 rounded-xl shadow-lg flex items-center gap-4 text-black">
+          <i class="fa-solid fa-gift text-2xl"></i>
+          <div class="flex-1">
+            <h3 class="text-md font-bold">Daily Bonus</h3>
+            <p class="text-xs">Claim your reward every 24 hours</p>
+          </div>
+        </div>
+      </div>
+      <!-- Slide 2 -->
+      <div class="min-w-full px-4">
+        <div class="bg-gradient-to-r from-purple-500 via-pink-500 to-red-400 p-4 rounded-xl shadow-lg flex items-center gap-4 text-white">
+          <i class="fa-solid fa-star text-2xl"></i>
+          <div class="flex-1">
+            <h3 class="text-md font-bold">Pro Benefits</h3>
+            <p class="text-xs">More tasks, more earnings</p>
+          </div>
+        </div>
+      </div>
+      <!-- Slide 3 -->
+      <div class="min-w-full px-4">
+        <div class="bg-gradient-to-r from-blue-600 to-indigo-500 p-4 rounded-xl shadow-lg flex items-center gap-4 text-white">
+          <i class="fa-solid fa-briefcase text-2xl"></i>
+          <div class="flex-1">
+            <h3 class="text-md font-bold">Jobs Available</h3>
+            <p class="text-xs">Finish tasks to earn quickly</p>
+          </div>
+        </div>
+      </div>
+      <!-- Slide 4 -->
+      <div class="min-w-full px-4">
+        <div class="bg-gradient-to-r from-green-500 to-emerald-400 p-4 rounded-xl shadow-lg flex items-center gap-4 text-white">
+          <i class="fa-solid fa-money-bill-wave text-2xl"></i>
+          <div class="flex-1">
+            <h3 class="text-md font-bold">Easy Withdraw</h3>
+            <p class="text-xs">Instant transfer anytime</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
 
  <div class="bg-black rounded-md p-4 flex items-center justify-between border border-gray-700 glow-yellow grid grid-cols-4 gap-4 mt-10">
   <a href="invite.html" class="flex flex-col items-center text-xs font-semibold">
@@ -200,7 +248,29 @@
     <span class="mt-1">Support</span>
   </a>
 </div>
-    <h1>Hello</h1>
+
+    <!-- Support Section -->
+<div class="bg-black rounded-md p-4 border border-gray-700 glow-yellow space-y-4">
+  <!-- Telegram Channel -->
+  <div class="bg-gradient-to-r from-blue-500 to-indigo-500 p-4 rounded-xl shadow-lg flex items-center gap-2 text-white border border-blue-300">
+    <i class="fa-brands fa-telegram text-3xl"></i>
+    <div class="flex-1">
+      <h3 class="text-md font-bold mb-1">Join Telegram Channel</h3>
+      <p class="text-xs text-white/80">Stay updated with the latest announcements</p>
+    </div>
+    <a href="https://t.me/esayjobofficialchannel" target="_blank" class="bg-white text-blue-600 px-3 py-1 text-sm rounded-md font-semibold shadow hover:bg-blue-100">Join</a>
+  </div>
+
+  <!-- Telegram Group -->
+  <div class="bg-gradient-to-r from-purple-600 to-pink-500 p-4 rounded-xl shadow-lg flex items-center gap-4 text-white border border-pink-300">
+    <i class="fa-brands fa-telegram text-3xl"></i>
+    <div class="flex-1">
+      <h3 class="text-md font-bold mb-1">Join Telegram Group</h3>
+      <p class="text-xs text-white/80">Chat and connect with our community</p>
+    </div>
+    <a href="https://t.me/esayjobofficialgroup" target="_blank" class="bg-white text-purple-700 px-3 py-1 text-sm rounded-md font-semibold shadow hover:bg-pink-100">Join</a>
+  </div>
+</div>
   </main>
 
   <!-- Bottom Navigation Bar -->
@@ -298,6 +368,18 @@
     window.toggleProfile = function () {
       document.getElementById("profileModal").classList.toggle("hidden");
     };
+  </script>
+
+  <!-- Carousel Script -->
+  <script>
+    let index = 0;
+    const carousel = document.getElementById('carousel');
+    const totalSlides = carousel.children.length;
+
+    setInterval(() => {
+      index = (index + 1) % totalSlides;
+      carousel.style.transform = `translateX(-${index * 100}%)`;
+    }, 3000);
   </script>
 </body>
 </html>
